@@ -12,6 +12,7 @@ permalink: /blog/
   body{margin:40px
   auto;max-width:650px;line-height:1.6;font-size:18px;color:#141414;padding:0
   10px}h1,h2,h3{line-height:1.2}
+  .post-card { margin-bottom: 16px; }
 </style>
 </head>
 
@@ -24,7 +25,22 @@ permalink: /blog/
 
 <h1>Blog</h1>
 
-<a href="/blog/mediocre/"
+<a class="post-card" href="/blog/hard/"
+   style="display:flex; align-items:center; gap:16px; padding:16px; border:1px solid #ddd; border-radius:8px; color:inherit; text-decoration:none;">
+  <div style="flex:1; min-width:0;">
+    <h2 style="margin:0 0 8px;">What is hard?</h2>
+    <p style="margin:0 0 8px;">If AI solves everything, what is left for humans to solve?</p>
+    <time datetime="2026-11-20" style="font-size:13px; color:#888;">
+      14 December 2026
+    </time>
+  </div>
+  <img src="{{ '/assets/images/gijsbrechts-easel.jpg' | relative_url }}"
+       alt=""
+       loading="lazy"
+       style="width:96px; height:96px; flex-shrink:0; object-fit:cover; object-position:center 35%; border-radius:6px;">
+</a>
+
+<a class="post-card" href="/blog/mediocre/"
    style="display:flex; align-items:center; gap:16px; padding:16px; border:1px solid #ddd; border-radius:8px; color:inherit; text-decoration:none;">
   <div style="flex:1; min-width:0;">
     <h2 style="margin:0 0 8px;">Being Mediocre</h2>
@@ -38,3 +54,5 @@ permalink: /blog/
        loading="lazy"
        style="width:96px; height:96px; flex-shrink:0; object-fit:cover; object-position:center 70%; border-radius:6px;">
 </a>
+
+

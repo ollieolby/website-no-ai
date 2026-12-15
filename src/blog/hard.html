@@ -23,6 +23,24 @@ permalink: /blog/hard/
     padding: 1rem 1.5rem;
     font-style: italic;
   }
+  .hero {
+    margin: 1.5em 0 2em;
+  }
+  .hero img {
+    width: auto;
+    max-width: 100%;
+    max-height: 80vh;
+    margin: 0 auto;
+    display: block;
+    border-radius: 4px;
+  }
+  .hero figcaption {
+    color: #777;
+    font-size: 0.8em;
+    font-style: italic;
+    margin-top: 0.4em;
+    text-align: center;
+  }
 </style>
 </head>
 
@@ -39,27 +57,48 @@ permalink: /blog/hard/
     <p class="subtitle">What problems do we have left to solve?</p>
 </header>
 
+<figure class="hero">
+  <img src="{{ '/assets/images/gijsbrechts-easel.jpg' | relative_url }}"
+       alt="A life-size painted cut-out of a wooden easel holding a dark still life of fruit and a gilded cup, with a palette, brushes and a small portrait tucked around it: every part, easel included, is paint on a flat board."
+       width="1320" height="2000">
+  <figcaption>Cornelis Norbertus Gijsbrechts, <a href="https://commons.wikimedia.org/wiki/File:Cornelius_Norbertus_Gijsbrechts,_Trompe_l%27oeil-staffeli_med_frugtstykke_Udsk%C3%A5ret_i_tr%C3%A6,_,_KMS5,_Statens_Museum_for_Kunst.jpg">Cut-Out Trompe l'Oeil Easel with Fruit Piece</a> (1670–72), Statens Museum for Kunst, Copenhagen. Public domain.<br>
+  Every part of it, easel included, is paint on a flat board. Magritte made the same point in <a href="https://www.nga.gov/collection/art-object-page.70170.html">The Human Condition</a> (1933).</figcaption>
+</figure>
+
 <p> 
-  With the solve of the Reimann hypothesis (amongst many other proofs), the mathematical world has been left aghast. There are lots of conflicting opinions, some say maths is dead, others say that there has never been a better time to get into maths. In this post, I want to go through some of my own thoughts about the progress of AI, all to try and answer two questions: what is hard right now? and what will be hard in the future?
+  With the solve of the Riemann hypothesis (amongst many other proofs), the mathematical world has been left aghast. There are lots of conflicting opinions, some say maths is dead, others say that there has never been a better time to get into maths. In this post, I want to go through some of my own thoughts about the progress of AI, all to try and answer two questions: what is hard right now? and what will be hard in the future?
 </p>
 
 <p>
-  First, lets discuss what is still hard right now. P=NP. This is probably the hardest problem in maths right now and maybe the last frontier of maths as we know it. This is a deceptively simple idea. P is the idea that a problem can be solved easily, and NP is the idea that a solution to a problem can be verified quickly. If P=NP then any problem that has an easily verifiable solution will also have an easy solution.
+  First, let's discuss what is still hard right now. <a href="https://www.claymath.org/millennium/p-vs-np/">P=NP</a>. This is probably the hardest problem in maths right now and maybe the last frontier of maths as we know it. This is a deceptively simple idea. P is the idea that a problem can be solved in polynomial time (quickly), and NP is the idea that a solution to a problem can be verified in polynomial time (quickly). If P=NP then any problem that has a quickly verifiable solution will also have a quick to find solution.
 </p>
 
 <p>
-  Thanks to the invention of Lean (a coding language for checking mathematical proofs), almost all maths becomes instantly checkable. Therefore, if P=NP turns out to be true and I suspect that this is the case, then potentially all of maths is... solved? Now I am no mathematician but I don't believe this opinion is particularly far fetched.
+  Thanks to the invention of <a href="https://lean-lang.org/">Lean</a> (a coding language for checking mathematical proofs), almost all maths becomes instantly checkable. Therefore, in a world where P=NP turns out to be true, then potentially all of maths is... solved? This is Gödel's view he wrote in <a href="https://rjlipton.com/the-gdel-letter/">a letter to von Neumann in 1956</a>.
 </p>
 
 <p>
-  So, in the interests of humans being useful, what is difficult to verify? and therefore, what is the next hardest problem to solve? Looking at the real world, questions like: does a new paradigm of teching work? Do vapes damage your lungs? Does this new alzheimer drug work? Does this new government policy fix poverty? These are all problems which cannot be instantly checked, the real world cant work faster than real life.
+   If we assume Gödel's world, what will be difficult to verify and therefore, what is the next hardest problem to solve? Looking at the real world, questions like: does a new paradigm of teaching work? Do vapes damage your lungs? Does this new Alzheimer's drug work? Does this new government policy fix poverty? These are all problems which can never be instantly checked, the real world cannot work faster than real life.
 </p>
 
 <p>
-  So the next question is, how can we make solutions to the questions above quickly verifyable. The answer of course is simulations.
+  However, we can find solutions to the questions above quickly through the use of high-fidelity simulations. Simulations allow us to effectively play the world faster than we can experience it. With simulations that are high fidelity, an agent can "play" in these environments to solve specific problems or learn how to behave. This is potentially the next frontier of human engagement with problems. Not the creation of the simulations but the validation of such simulators. AI cannot probe the real environment in the same ways that humans can and so the validation of how many environments behave will need a human in the loop for a while to come now.
+</p>
+
+<p>
+  I could foresee a world in some years time where AI is able to probe the environment the same ways that humans do, through advancements in robotics and embodied AI. For a properly robust look forward I think we need to look beyond simulation fidelity for humans' last stand. We already have agents training in environments and learning how certain interactions cause certain reactions. These we call world models, because the agent has some "model" of the environment or world they are in. If this is a simulation environment, this can then translate to the real world.
+</p>
+
+<p>
+  Humans already inherently build world models through the idea of <a href="https://doi.org/10.1038/nrn2787">Fristonian active inference</a>. This is the idea that our brains are constantly making inferences about the world by making models about what will happen and in doing so, trying to minimise how surprised the brain is by the environment. Training AI in the same way that we humans experience the world will likely accelerate intelligence again. There are lots of studies showing how the amount of information an experience provides a human is far higher than the information gathered by just reading about an experience - I am unlikely to be good at football by reading the autobiography of Harry Kane.
+</p>
+
+<p>
+  Now let's tie this all in to the title question. What is hard anymore? As it stands I don't believe the hardest thing will be problem solutions, but instead problem creations. AI has solved hundreds of maths proofs, but has not created maths problems at the same frequency. I know that we will never ever run out of problems, this is not how the world works. But often it can be very challenging to think of new problems that have not been solved. The skill in the future will be in defining problems everyone has learnt to live with and no longer notices. AI + high fidelity simulation will then give the solutions to these problems. How can you create new problems? - this is the question I am looking forward to answering for the foreseeable, which is weird to say.
+</p>
+
+<p>
+  Further reading: Bill Joy, <a href="https://www.wired.com/2000/04/joy-2/">Why the Future Doesn't Need Us</a> (Wired, 2000).
 </p>
 
 </body>
-
-<!-- references to include -->
-<!-- https://www.wired.com/2000/04/joy-2/ -->
